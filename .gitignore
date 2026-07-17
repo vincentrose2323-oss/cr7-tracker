@@ -1,0 +1,4 @@
+node_modules
+dist
+.npm-bootstrap
+.DS_Store
